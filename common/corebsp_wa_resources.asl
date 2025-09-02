@@ -1,0 +1,16 @@
+
+
+Scope(\_SB_.PEP0)
+{
+	Method(LPMD)
+    {
+        Return(LPCC)
+    }
+
+    Name(LPCC,
+    Package ()
+    {
+
+    })
+
+}

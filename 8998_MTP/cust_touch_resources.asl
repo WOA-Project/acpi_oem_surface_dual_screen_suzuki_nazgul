@@ -1,0 +1,190 @@
+
+
+Scope(\_SB_.PEP0)
+{
+
+  Method(LPMX)
+  {
+     Return(LPXC)
+  }
+
+  Name(LPXC,
+    Package(){
+
+        Package()
+        {
+             "DEVICE",
+             "\\_SB.TSC1",
+             Package()
+             {
+                 "DSTATE",
+                 0x0,
+                 package()
+                 {
+                     "TLMMGPIO",
+                     package()
+                     {
+                         89,
+                         0,
+                         0,
+                         1,
+                         0,
+                         0,
+                     },
+                 },
+
+                 package()
+                 {
+                        "PMICVREGVOTE",
+                         package()
+                         {
+                            "PPP_RESOURCE_ID_LDO6_A",
+                            1,
+                            1800000,
+                            40000,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                        },
+                 },
+
+                 package()
+                 {
+                        "PMICVREGVOTE",
+                        package()
+                        {
+                            "PPP_RESOURCE_ID_LDO28_A",
+                            1,
+                            2850000,
+                            20000,
+                            1,
+                            0,
+                            1,
+                            0,
+                            0,
+                            0,
+                       },
+                 },
+
+                 package()
+                 {
+                     "DELAY",
+                     package()
+                     {
+                         2,
+                     }
+                 },
+
+                 package()
+                 {
+                     "TLMMGPIO",
+                     package()
+                     {
+                         89,
+                         1,
+                         0,
+                         1,
+                         0,
+                         0,
+                     },
+                 },
+
+                 package()
+                 {
+                     "TLMMGPIO",
+                     package()
+                     {
+                         125,
+                         1,
+                         0,
+                         0,
+                         3,
+                         0,
+                     },
+                 },
+
+                 package()
+                 {
+                     "DELAY",
+                     package()
+                     {
+                         200,
+                     }
+                 },
+             },
+             Package()
+             {
+                 "DSTATE",
+                 0x3,
+
+                 package()
+                 {
+                         "PMICVREGVOTE",
+                         package()
+                         {
+                             "PPP_RESOURCE_ID_LDO6_A",
+                             1,
+                             0,
+                             0,
+                             0,
+                             0,
+                             0,
+                             0,
+                             0,
+                             0,
+                         },
+                  },
+
+                 package()
+                 {
+                         "PMICVREGVOTE",
+                         package()
+                         {
+                             "PPP_RESOURCE_ID_LDO28_A",
+                             1,
+                             0,
+                             0,
+                             0,
+                             0,
+                             0,
+                             0,
+                             0,
+                             0,
+                        },
+                  },
+
+                  package()
+                  {
+                      "TLMMGPIO",
+                      package()
+                      {
+                          89,
+                          0,
+                          0,
+                          1,
+                          0,
+                          0,
+                      },
+                  },
+
+                 package()
+                 {
+                     "TLMMGPIO",
+                     package()
+                     {
+                         125,
+                         1,
+                         0,
+                         0,
+                         1,
+                         0,
+                     },
+                 },
+
+             },
+         },
+    })
+}

@@ -1,0 +1,20 @@
+
+
+Device(SPMI)
+{
+   Name(_HID, "QCOM0015")
+   Alias(\_SB.PSUB, _SUB)
+   Name(_UID, One)
+   Name(_CCA, 0)
+
+   Method(_CRS, 0x0, NotSerialized)
+   {
+      Name(RBUF, ResourceTemplate ()
+      {
+         Memory32Fixed(ReadWrite, 0x08000000, 0x02800000)
+      })
+      Return(RBUF)
+   }
+
+   Include("spmi_conf.asl")
+}
